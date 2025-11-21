@@ -1,5 +1,5 @@
 [project]
-name = "mcp_logic"
+name = "iflow-mcp_mcp_logic"
 version = "0.1.0"
 description = "MCP server for logical reasoning using Prover9"
 requires-python = ">=3.10"
